@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-vidu",
+  "destination": "skills/scenario-vidu",
+  "modifications": [],
+  "installed_skill_sha256": "db77f10e74a6318135b7dbca64550c20066413be35f7846881654620f15e259b"
+}

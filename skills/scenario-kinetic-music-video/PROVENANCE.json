@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-kinetic-music-video",
+  "destination": "skills/scenario-kinetic-music-video",
+  "modifications": [],
+  "installed_skill_sha256": "b67ec0aa9f98ef4a6e4d8b0efe94849b42a0bb312eb59c4d99e6300d21720e70"
+}

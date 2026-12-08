@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-game-ua-ads",
+  "destination": "skills/scenario-game-ua-ads",
+  "modifications": [],
+  "installed_skill_sha256": "9b675f5386a849fd6b1a80b3159155985385d012149ecefc9d43ba19d289a7c4"
+}

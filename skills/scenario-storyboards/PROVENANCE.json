@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-storyboards",
+  "destination": "skills/scenario-storyboards",
+  "modifications": [],
+  "installed_skill_sha256": "d49ac65f0e925c380c860762cf7c21dc7bdec79f71fbf7c0539548fffe7ab87b"
+}

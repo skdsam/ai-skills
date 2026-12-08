@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-luma-image",
+  "destination": "skills/scenario-luma-image",
+  "modifications": [],
+  "installed_skill_sha256": "d6f39915f1cbe1de8ba5ba31d6b1ee4652cd2f269ba8181511f9b83eef45921b"
+}

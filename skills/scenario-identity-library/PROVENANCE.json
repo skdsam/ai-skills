@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-identity-library",
+  "destination": "skills/scenario-identity-library",
+  "modifications": [],
+  "installed_skill_sha256": "011ed04f1806c3ae2f6e4bb27a636cd8170b9198935f77d1ba3b89ff8479a94a"
+}

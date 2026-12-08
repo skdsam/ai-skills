@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-kling",
+  "destination": "skills/scenario-kling",
+  "modifications": [],
+  "installed_skill_sha256": "4c88434798172ceb6cf06adca816d41e8c855580b210ba4a74c558b67db2d6a9"
+}

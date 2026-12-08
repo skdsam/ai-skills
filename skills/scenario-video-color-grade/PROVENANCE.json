@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-video-color-grade",
+  "destination": "skills/scenario-video-color-grade",
+  "modifications": [],
+  "installed_skill_sha256": "ee9eec207f7e43ff7181b233f641109f412c6f3a623e0454c83d6a4d72ac0ad5"
+}

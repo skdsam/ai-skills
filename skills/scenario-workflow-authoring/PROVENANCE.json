@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-workflow-authoring",
+  "destination": "skills/scenario-workflow-authoring",
+  "modifications": [],
+  "installed_skill_sha256": "c08f641c9eeb8ca62dbfec17a30dac29d1dc305281866aba74a6929254472afe"
+}

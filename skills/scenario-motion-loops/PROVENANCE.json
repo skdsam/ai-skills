@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-motion-loops",
+  "destination": "skills/scenario-motion-loops",
+  "modifications": [],
+  "installed_skill_sha256": "d450593e1dc04040c82d9756e81f390882130298dcd4e291a78491eb8de44c86"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-sparc3d",
+  "destination": "skills/scenario-sparc3d",
+  "modifications": [],
+  "installed_skill_sha256": "fdc79e91f444263c9e7409ecd951163f245e11ab7027dbb121f87d64fcef89a1"
+}

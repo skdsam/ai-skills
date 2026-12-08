@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-moderation",
+  "destination": "skills/scenario-moderation",
+  "modifications": [],
+  "installed_skill_sha256": "b904a6975151bd54650e9caafd44190241dad693c348bf8466c90171628e9120"
+}

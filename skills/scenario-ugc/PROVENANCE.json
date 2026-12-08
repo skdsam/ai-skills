@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-ugc",
+  "destination": "skills/scenario-ugc",
+  "modifications": [],
+  "installed_skill_sha256": "514f860c352a4d1c00db4aeb18a2c0cb85f883145ccf8bf47153851cf3ccc5bc"
+}

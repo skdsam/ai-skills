@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-minimax-video",
+  "destination": "skills/scenario-minimax-video",
+  "modifications": [],
+  "installed_skill_sha256": "ec90905a729fd2670331d09f707cb1c1cd6663aa2948dd4d1f2a42b9a186d779"
+}

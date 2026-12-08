@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-runway",
+  "destination": "skills/scenario-runway",
+  "modifications": [],
+  "installed_skill_sha256": "5ffdc6c9ee02c6daa1df234be6d8fec6720ff2f6af293596743a6d74b5f42c08"
+}

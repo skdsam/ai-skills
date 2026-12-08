@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-orbit-views",
+  "destination": "skills/scenario-orbit-views",
+  "modifications": [],
+  "installed_skill_sha256": "8c6b2f906f7e18dcfee1d32011feadb9d31a01f84c6618267169df86eccbf0b7"
+}

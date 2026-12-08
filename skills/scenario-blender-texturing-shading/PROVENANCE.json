@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-texturing-shading",
+  "destination": "skills/scenario-blender-texturing-shading",
+  "modifications": [],
+  "installed_skill_sha256": "c622738e3026c0a59bef653996a6a97f0fd09240ae0ae9f659694f4827e5b3b3"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-luma-video",
+  "destination": "skills/scenario-luma-video",
+  "modifications": [],
+  "installed_skill_sha256": "97ea088bfb2254f5c5043e00dae74a8725d1ab19a9da0f92024203a03c65e3bc"
+}

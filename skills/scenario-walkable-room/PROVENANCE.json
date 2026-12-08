@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-walkable-room",
+  "destination": "skills/scenario-walkable-room",
+  "modifications": [],
+  "installed_skill_sha256": "d476f1a88488e17967995fd1b260248bcc26e9b3241e24a40e4cdef8220ea65d"
+}

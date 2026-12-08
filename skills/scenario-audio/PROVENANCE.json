@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-audio",
+  "destination": "skills/scenario-audio",
+  "modifications": [],
+  "installed_skill_sha256": "52153024708b51036690da97ff9b0c2e880f6af2ce9d2ad2c8ee0053d7b15c01"
+}

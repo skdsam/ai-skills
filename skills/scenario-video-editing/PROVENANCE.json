@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-video-editing",
+  "destination": "skills/scenario-video-editing",
+  "modifications": [],
+  "installed_skill_sha256": "0818c71744192b5f6b6a67a4c988fd06f011d73e801bbbf0beae46b80da83895"
+}

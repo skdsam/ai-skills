@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-meshy",
+  "destination": "skills/scenario-meshy",
+  "modifications": [],
+  "installed_skill_sha256": "5060e1ac115658514d428a4d324ec98ddd2275570203f7ff26daa2c110a28bb7"
+}

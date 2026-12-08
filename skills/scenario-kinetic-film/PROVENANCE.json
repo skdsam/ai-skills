@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-kinetic-film",
+  "destination": "skills/scenario-kinetic-film",
+  "modifications": [],
+  "installed_skill_sha256": "3957df7775ee0b540c6086547367151b04c75dd2547a7041ad27ed60f835e638"
+}

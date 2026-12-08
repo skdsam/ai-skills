@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-rodin",
+  "destination": "skills/scenario-rodin",
+  "modifications": [],
+  "installed_skill_sha256": "39d341d73d2a2c924bde8f0774a1ddafc4d08aa09ccd9822bc89ca076e8c4a2f"
+}

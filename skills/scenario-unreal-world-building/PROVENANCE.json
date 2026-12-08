@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-world-building",
+  "destination": "skills/scenario-unreal-world-building",
+  "modifications": [],
+  "installed_skill_sha256": "dce2bff1b399192202ef4787a461a4055100be2b998e13080f3cd56f993a27f2"
+}

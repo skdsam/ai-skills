@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-vfx",
+  "destination": "skills/scenario-unreal-vfx",
+  "modifications": [],
+  "installed_skill_sha256": "21e9329f8aa3874a9da6d5413c122d2f4fec38a566a828aa915217e5019b91ff"
+}

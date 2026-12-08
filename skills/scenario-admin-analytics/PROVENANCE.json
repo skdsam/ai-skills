@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-admin-analytics",
+  "destination": "skills/scenario-admin-analytics",
+  "modifications": [],
+  "installed_skill_sha256": "a9b98a5527f1ba02f55814366033ac38a453318d2d8641641a4f7ed79b1fd132"
+}

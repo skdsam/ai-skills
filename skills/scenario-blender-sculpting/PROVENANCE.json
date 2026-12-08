@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-sculpting",
+  "destination": "skills/scenario-blender-sculpting",
+  "modifications": [],
+  "installed_skill_sha256": "5d4ebb08e2ef89dda2a4f0fee5c0f530a1bdc5875fcb27384af112609db921ca"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-chatgpt-pet-update",
+  "destination": "skills/scenario-chatgpt-pet-update",
+  "modifications": [],
+  "installed_skill_sha256": "b90684829162ea300a5aa2568b6bfde94ec825227680f5d554f89c66699422a0"
+}

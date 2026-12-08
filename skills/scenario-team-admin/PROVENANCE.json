@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-team-admin",
+  "destination": "skills/scenario-team-admin",
+  "modifications": [],
+  "installed_skill_sha256": "468e4af3fbba818bacbf8bc73277704ccdea356c9d27be79a235da482cd8fa14"
+}

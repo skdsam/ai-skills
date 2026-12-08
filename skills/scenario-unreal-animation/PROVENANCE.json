@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-animation",
+  "destination": "skills/scenario-unreal-animation",
+  "modifications": [],
+  "installed_skill_sha256": "787d183d998213b44ab9b8c5c88b2345214198fd8b61728f390129a0b28060ac"
+}

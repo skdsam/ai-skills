@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-gpt-image",
+  "destination": "skills/scenario-gpt-image",
+  "modifications": [],
+  "installed_skill_sha256": "db6abfbd1390ac2b011aed819b842ffb72ddca11696a0c65d7561c32081e5b00"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-seedream",
+  "destination": "skills/scenario-seedream",
+  "modifications": [],
+  "installed_skill_sha256": "b7748834de5e8e30d2893bebabdb03d3438e53d979412bc6b7651f9b23e9e719"
+}

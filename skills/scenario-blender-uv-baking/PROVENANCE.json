@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-uv-baking",
+  "destination": "skills/scenario-blender-uv-baking",
+  "modifications": [],
+  "installed_skill_sha256": "5891e74126f44fbc6543260cb3d069bd13bf377a1581a6bc6af1abe04648e0af"
+}

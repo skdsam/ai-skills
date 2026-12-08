@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-expert",
+  "destination": "skills/scenario-unreal-expert",
+  "modifications": [],
+  "installed_skill_sha256": "c8b7ca197f68a0adc4a52103d28a871a8b2f49a5214a89dc542b205a2cf02491"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-side-view-game-kit",
+  "destination": "skills/scenario-side-view-game-kit",
+  "modifications": [],
+  "installed_skill_sha256": "2ff083afaded98486423dfb84e7e456b544a7970e5f8c39910866713154b86b8"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-refine-loop",
+  "destination": "skills/scenario-refine-loop",
+  "modifications": [],
+  "installed_skill_sha256": "76ef1d3c2bf266c4a06dcbdd41e5f0403ac0f0f2614073dc8b6f301d8b93b93e"
+}

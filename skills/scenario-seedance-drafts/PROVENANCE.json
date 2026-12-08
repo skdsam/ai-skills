@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-seedance-drafts",
+  "destination": "skills/scenario-seedance-drafts",
+  "modifications": [],
+  "installed_skill_sha256": "d64802c7277ddb67812360c62d0259bc2e967b7d20e3acf473d15775bce87db1"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-grok-imagine-image",
+  "destination": "skills/scenario-grok-imagine-image",
+  "modifications": [],
+  "installed_skill_sha256": "3c7e30ae60a37d8062ba321e6d0d9f99d444c02d1fb847c6dcb72fd5740e2320"
+}

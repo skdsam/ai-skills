@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-patina-retexture",
+  "destination": "skills/scenario-patina-retexture",
+  "modifications": [],
+  "installed_skill_sha256": "e833375001e2f6a41a51487c23b95b996a0c1e942ae49ae5a09b26ec0086eedf"
+}

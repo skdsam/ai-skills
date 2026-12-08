@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-comic-creator",
+  "destination": "skills/scenario-comic-creator",
+  "modifications": [],
+  "installed_skill_sha256": "19aca82691ab0360e6f78a072de4b1465d089d7a4669a6b8787f253c03bf0873"
+}

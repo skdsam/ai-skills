@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-task-tracking",
+  "destination": "skills/scenario-task-tracking",
+  "modifications": [],
+  "installed_skill_sha256": "af9bb1823e6b4b2cd7803dc2bc5f77d7aeee6231146e7bc45810b7a84fe70550"
+}

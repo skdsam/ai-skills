@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-textures",
+  "destination": "skills/scenario-textures",
+  "modifications": [],
+  "installed_skill_sha256": "3a213ff215a4080d34d6960eac6d81a578c23be18c8d01c9ffffe26453a63e1f"
+}

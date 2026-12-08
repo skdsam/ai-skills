@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-previs-storyboard",
+  "destination": "skills/scenario-blender-previs-storyboard",
+  "modifications": [],
+  "installed_skill_sha256": "a67746d8b4df656e9d287ba6d24dfd7415a6669f483318deb40bba24b94ab11b"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-caption-studio",
+  "destination": "skills/scenario-caption-studio",
+  "modifications": [],
+  "installed_skill_sha256": "4ba70eef8b28043b8d3eba36c51f79447c5f894da644fa8a694fb4cd51fba746"
+}

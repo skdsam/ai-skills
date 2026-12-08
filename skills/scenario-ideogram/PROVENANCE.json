@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-ideogram",
+  "destination": "skills/scenario-ideogram",
+  "modifications": [],
+  "installed_skill_sha256": "1c4098dfa895bc62dbea14be67a03de5627ae8e7fe5943ad45aec1c28bd72d05"
+}

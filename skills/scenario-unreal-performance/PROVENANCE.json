@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-performance",
+  "destination": "skills/scenario-unreal-performance",
+  "modifications": [],
+  "installed_skill_sha256": "9d763c6eaca98434aeb26a9e37603534f13a47c7f812dadf4387a0ff61f45a28"
+}

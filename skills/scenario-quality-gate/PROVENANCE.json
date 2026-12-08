@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-quality-gate",
+  "destination": "skills/scenario-quality-gate",
+  "modifications": [],
+  "installed_skill_sha256": "39fa4bdd69503f84b64ca3f97dd4e6fc844ed5aa6e815c6615fb7c8bf960235f"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-pipeline-automation",
+  "destination": "skills/scenario-unreal-pipeline-automation",
+  "modifications": [],
+  "installed_skill_sha256": "906974c5e9f08da2ac890c55eac36c4a22183daffa494f8c219556cad17f7e15"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-video-assembly",
+  "destination": "skills/scenario-video-assembly",
+  "modifications": [],
+  "installed_skill_sha256": "ed819e56564c4953607e374584aa07ac42fd86b2180d0b245582e0674c08e22a"
+}

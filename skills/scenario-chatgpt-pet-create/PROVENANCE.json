@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-chatgpt-pet-create",
+  "destination": "skills/scenario-chatgpt-pet-create",
+  "modifications": [],
+  "installed_skill_sha256": "2635dd82c9fe8d7d12bbb249b8a60eb2b435d612a2a6ac7aba67e556e5f57bd8"
+}

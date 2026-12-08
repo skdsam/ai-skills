@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-reel-recast",
+  "destination": "skills/scenario-reel-recast",
+  "modifications": [],
+  "installed_skill_sha256": "397b1ee22a10569c259054429616ff8642b101774796b0ff77602c7bee744377"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-fan-cam",
+  "destination": "skills/scenario-fan-cam",
+  "modifications": [],
+  "installed_skill_sha256": "ee59d0ffe877ef757f27282cb4cc49d79da66324f124539059dde45c1ba5a8e2"
+}

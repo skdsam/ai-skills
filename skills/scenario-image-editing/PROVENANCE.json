@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-image-editing",
+  "destination": "skills/scenario-image-editing",
+  "modifications": [],
+  "installed_skill_sha256": "a47caaec2c0c701b24e520b13575bfe7de28390e5a1ec0ed92b5bd0363c75be2"
+}

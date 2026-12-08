@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-asset-analysis",
+  "destination": "skills/scenario-asset-analysis",
+  "modifications": [],
+  "installed_skill_sha256": "8665c3a26989546715edbffd7bab861c51c396d85264a04fe2549845b75314d4"
+}

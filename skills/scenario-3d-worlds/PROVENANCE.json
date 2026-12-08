@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-3d-worlds",
+  "destination": "skills/scenario-3d-worlds",
+  "modifications": [],
+  "installed_skill_sha256": "ed2dcffd147e0110585eec91c7bef59faad25e0c7856b71a826adb3f434d0254"
+}

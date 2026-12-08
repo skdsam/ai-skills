@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-retopology",
+  "destination": "skills/scenario-blender-retopology",
+  "modifications": [],
+  "installed_skill_sha256": "bf462aa82b99b0f56e019f20dcc16367ce1205d7c1233b647b93401552d6ff66"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-cinematics",
+  "destination": "skills/scenario-unreal-cinematics",
+  "modifications": [],
+  "installed_skill_sha256": "59bc33370154aa42520f1a2be5f2d9848adeab594b5a5ce28d157b9a92beb73f"
+}

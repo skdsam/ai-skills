@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-blockout",
+  "destination": "skills/scenario-blender-blockout",
+  "modifications": [],
+  "installed_skill_sha256": "04ff227fea90f55a626049dc461fd8bc098d6f12101fceb108b0d5c918603134"
+}

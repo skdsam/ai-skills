@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-lighting-rendering",
+  "destination": "skills/scenario-unreal-lighting-rendering",
+  "modifications": [],
+  "installed_skill_sha256": "c50f86f0dc2145381d1c475118580243a89ebd886555e2885880d5e03322178c"
+}

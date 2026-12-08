@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-lighting-rendering",
+  "destination": "skills/scenario-blender-lighting-rendering",
+  "modifications": [],
+  "installed_skill_sha256": "4d29cc85bd604ed691d54e35a0105be438f33205d450024f6872012750dd8277"
+}

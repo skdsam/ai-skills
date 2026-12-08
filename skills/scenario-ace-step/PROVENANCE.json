@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-ace-step",
+  "destination": "skills/scenario-ace-step",
+  "modifications": [],
+  "installed_skill_sha256": "44d3b1af9953e3137d290717f572d9f67177a6b735b4fa83c50de5696b75dea6"
+}

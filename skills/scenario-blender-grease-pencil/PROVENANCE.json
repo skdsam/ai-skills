@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-grease-pencil",
+  "destination": "skills/scenario-blender-grease-pencil",
+  "modifications": [],
+  "installed_skill_sha256": "cb5ad3f7f9f58ca20b2fd365b5a67b2c8ae178c387def17efa793665705e63a0"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-brand-kit",
+  "destination": "skills/scenario-brand-kit",
+  "modifications": [],
+  "installed_skill_sha256": "8e2e7a8f94210785aa3e8baa85155fa9a78ebab46fd1b0e2e8128f7f9462a1de"
+}

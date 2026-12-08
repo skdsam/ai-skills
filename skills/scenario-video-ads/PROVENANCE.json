@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-video-ads",
+  "destination": "skills/scenario-video-ads",
+  "modifications": [],
+  "installed_skill_sha256": "f6085c4a51169c4616b6d8acd8fb2ba22a1d0be7a087d3510bb57a363730a03f"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-animation",
+  "destination": "skills/scenario-blender-animation",
+  "modifications": [],
+  "installed_skill_sha256": "0e69c29ff17a33759619c57cc62472d00f80f3c4e2a9d41703e35178d1f81476"
+}

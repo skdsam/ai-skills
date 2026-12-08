@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/game-engines/unreal/scenario-unreal-materials",
+  "destination": "skills/scenario-unreal-materials",
+  "modifications": [],
+  "installed_skill_sha256": "5a70b94703cbbf1b1f8ce5d0884e6190e0b868354ddbec74e2f5c71a00c97797"
+}

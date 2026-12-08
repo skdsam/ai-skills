@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-minimax-music",
+  "destination": "skills/scenario-minimax-music",
+  "modifications": [],
+  "installed_skill_sha256": "c97970de7c2cf4bda7364acf546f67b1c8e3a97dd31c2760a7180dd3498f0c87"
+}

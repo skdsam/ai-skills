@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-hair",
+  "destination": "skills/scenario-blender-hair",
+  "modifications": [],
+  "installed_skill_sha256": "8676a6b43059aa7f250fd09867c25947661b48075e5e7d28e771e03105c1c508"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-text-overlay",
+  "destination": "skills/scenario-text-overlay",
+  "modifications": [],
+  "installed_skill_sha256": "5c9aaa1e5bdec5374bab33d668027aa17ab5f2c788619c237d9f6099b2f068ef"
+}

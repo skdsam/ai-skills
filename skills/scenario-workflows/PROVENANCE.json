@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-workflows",
+  "destination": "skills/scenario-workflows",
+  "modifications": [],
+  "installed_skill_sha256": "989aca92a672ca3abda1bf4844b35fe5a4649210d5d0b685dddc67dbe68b065d"
+}

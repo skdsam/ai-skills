@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-gemini-omni",
+  "destination": "skills/scenario-gemini-omni",
+  "modifications": [],
+  "installed_skill_sha256": "176d17fa87136c7d5beb0b0a7627176bc976b6fe95f84c2118e6e5ff296ded1c"
+}

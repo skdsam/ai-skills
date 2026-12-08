@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-veo",
+  "destination": "skills/scenario-veo",
+  "modifications": [],
+  "installed_skill_sha256": "5974da02e6cb83dba35847fe64dd7a8b9a691f3cb8473c05c860c5522ecb1fc0"
+}

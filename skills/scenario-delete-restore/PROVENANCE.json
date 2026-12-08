@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-delete-restore",
+  "destination": "skills/scenario-delete-restore",
+  "modifications": [],
+  "installed_skill_sha256": "817b799c57e1dd91c02740b687fff81f43340b787401b6fd5c0e48219df5a1e3"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-ad-variants",
+  "destination": "skills/scenario-ad-variants",
+  "modifications": [],
+  "installed_skill_sha256": "3c50df710c6129f73c6ab3282cc7bffe895a2c58435d30945adeb37ed3020184"
+}

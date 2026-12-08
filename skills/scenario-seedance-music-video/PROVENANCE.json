@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-seedance-music-video",
+  "destination": "skills/scenario-seedance-music-video",
+  "modifications": [],
+  "installed_skill_sha256": "86420ce307c0ae2c8ac8a15907d245b33e2ec842f53bf6cf4256eda499266e50"
+}

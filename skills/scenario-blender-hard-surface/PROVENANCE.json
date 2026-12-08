@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/dcc/blender/scenario-blender-hard-surface",
+  "destination": "skills/scenario-blender-hard-surface",
+  "modifications": [],
+  "installed_skill_sha256": "5ea3ae0ab9e05c50dfc2b6a39b2a66b038c400f8a73b1337673b6b6c1de312fc"
+}

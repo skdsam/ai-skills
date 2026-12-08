@@ -1,0 +1,8 @@
+{
+  "repository": "scenario-labs/skills",
+  "commit": "65cdc363ac004173c644c0758265946c1fcdef22",
+  "source_path": "skills/scenario-grok-imagine-video",
+  "destination": "skills/scenario-grok-imagine-video",
+  "modifications": [],
+  "installed_skill_sha256": "80d74ec76a7af099e1aa78f16abb540a8c81dcbcbf3f738aba20e47f07153a36"
+}
