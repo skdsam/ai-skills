@@ -1,0 +1,15 @@
+{
+  "creator": "SkdSam",
+  "storefront_url": "https://superhivemarket.com/creators/skdsam",
+  "tagline": "Practical Blender add-ons for procedural environments, lighting, materials, camera control, animation, and scene organization.",
+  "featured_products": [
+    {
+      "name": "Collection Compactor",
+      "url": "https://superhivemarket.com/products/collection-compactor",
+      "category": "Scene Organization",
+      "blurb": "Compact, solo, focus, ghost, snapshot, and optimize heavy Blender collections without losing hidden objects.",
+      "accent": "#ffa75b"
+    }
+  ],
+  "notes": "Add newly published SkdSam Superhive products to featured_products so the optional 'More by SkdSam' cross-promo footer automatically links 2-3 complementary add-ons."
+}

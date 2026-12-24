@@ -124,6 +124,7 @@ sci-fi-punk-worlds | sci-fi-punk-worlds | Sci-fi and punk world art direction fo
 sculpting | sculpting | Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use whe
 stop-motion-craft-style | stop-motion-craft-style | Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues.
 stylized-style | stylized-style | Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use fo
+superhive-product-page | superhive-product-page | Create high-converting, sanitizer-safe Superhive (formerly Blender Market) product pages, real in-Blender animated WebP add-on demos, 5 exac
 texture-workflow | texture-workflow | Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-re
 unreal-export | unreal-export | Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP.
 uv-workflow | uv-workflow | Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshe

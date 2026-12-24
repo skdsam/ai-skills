@@ -1,0 +1,260 @@
+<!--
+  Superhive Sanitizer-Safe Component Library (SkdSam Dark-Studio Default)
+  - Strictly uses Superhive-accepted tags & inline styles only.
+  - Every margin, padding, and box-sizing uses !important to beat Superhive host resets.
+  - Zero <style>, <script>, <svg>, gap, display:grid, or CSS variables.
+  - Replace {{PLACEHOLDERS}} and choose per-chapter band backgrounds + accent colors.
+-->
+
+<!-- ====================================================================== -->
+<!-- 0. OUTER PAGE WRAPPER (Paste everything inside this div into Code View) -->
+<!-- ====================================================================== -->
+<div style="max-width:1200px;margin:0 auto !important;background:#0c1320;color:#edf3ff;font-family:Arial,Helvetica,sans-serif;overflow-wrap:anywhere;text-align:left;">
+
+  <!-- ==================================================================== -->
+  <!-- 1. HERO BAND (Radial glow + eyebrow + title + pills + hero media)     -->
+  <!-- ==================================================================== -->
+  <div style="padding:38px 24px !important;box-sizing:border-box !important;background:radial-gradient(ellipse at 93% 0%,#392820 0%,transparent 50%),#101928;border-top:4px solid #ff9c48;">
+    <p style="color:#ffa75b;font:bold 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:1.7px;margin:0 0 12px !important;">SkdSam &nbsp; / &nbsp; Blender add-on &nbsp; / &nbsp; Version {{VERSION}}</p>
+    <h2 style="font:bold 42px/1.04 Arial,sans-serif;letter-spacing:-1.6px;color:#fff;margin:0 0 15px !important;">{{PRODUCT_FIRST}} <span style="color:#ffa75b;">{{PRODUCT_ACCENT}}</span></h2>
+    <p style="color:#fff;font:bold 25px/1.25 Arial,sans-serif;margin:0 0 12px !important;">{{HERO_TAGLINE}}</p>
+    <div style="max-width:790px;">
+      <p style="color:#c6cfde;font:normal 16px/1.65 Arial,sans-serif;margin:0 !important;">{{HERO_SUMMARY}}</p>
+    </div>
+
+    <!-- Compatibility / Key Spec Pills -->
+    <div style="display:flex;flex-wrap:wrap;margin:17px -5px 21px !important;">
+      <span style="border:1px solid #42526a;border-radius:22px;background:#172234;color:#eaf0fc;font:bold 13px/1.4 Arial,sans-serif;padding:7px 14px !important;margin:5px !important;">Blender 3.6 LTS – 5.2</span>
+      <span style="border:1px solid #42526a;border-radius:22px;background:#172234;color:#eaf0fc;font:bold 13px/1.4 Arial,sans-serif;padding:7px 14px !important;margin:5px !important;">{{PILL_2}}</span>
+      <span style="border:1px solid #42526a;border-radius:22px;background:#172234;color:#eaf0fc;font:bold 13px/1.4 Arial,sans-serif;padding:7px 14px !important;margin:5px !important;">{{PILL_3}}</span>
+      <span style="border:1px solid #42526a;border-radius:22px;background:#172234;color:#eaf0fc;font:bold 13px/1.4 Arial,sans-serif;padding:7px 14px !important;margin:5px !important;">One installable ZIP</span>
+    </div>
+
+    <!-- Hero Showcase Frame -->
+    <div style="border:1px solid #475264;border-radius:14px;overflow:hidden;">
+      <img src="{{HERO_IMAGE}}" alt="{{HERO_IMAGE_ALT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+    </div>
+    <p style="margin:14px 0 0 !important;color:#bdcbdd;font:normal 15px/1.6 Arial,sans-serif;"><strong style="color:#ffa75b;">{{CAPTION_LEAD}}</strong> {{CAPTION_BODY}}</p>
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- 2. CHAPTER BAND (Choose distinct band BG + accent per chapter)        -->
+  <!--    Suggested band/accent pairs:                                      -->
+  <!--      01 Slate  #101722 + #ffad66    05 Indigo   #17182c + #c7b4ff    -->
+  <!--      02 Teal   #0d2328 + #6edfc8    06 CyanDark #0b2226 + #78e6cd    -->
+  <!--      03 Navy   #101d32 + #81caff    07 WarmDark #241f1c + #ffbd72    -->
+  <!--      04 Plum   #231a2a + #efabda    08 Alert    #2a1b1d + #ffad85    -->
+  <!-- ==================================================================== -->
+  <div style="background:#101722;padding:40px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+
+    <!-- Chapter Header -->
+    <div style="max-width:1000px;">
+      <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#ffad66;">01 &nbsp; / &nbsp; {{CHAPTER_LABEL}}</p>
+      <h2 style="font:bold 33px/1.14 Arial,sans-serif;letter-spacing:-1px;margin:0 !important;color:#fff;">{{CHAPTER_HEADING}}</h2>
+      <div style="margin:13px 0 0 !important;">
+        <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{CHAPTER_INTRO}}</p>
+      </div>
+    </div>
+
+    <!-- MODULE A: 2:1 Asymmetric Feature Split (Media Left, Copy Right) -->
+    <!-- Swap the two child divs to flip Copy Left / Media Right -->
+    <div style="margin:28px 0 0 !important;">
+      <div style="display:flex;flex-wrap:wrap;margin:-9px !important;align-items:center;">
+        <div style="flex:2 1 420px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{SPLIT_IMAGE}}" alt="{{SPLIT_ALT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+        </div>
+        <div style="flex:1 1 238px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <div style="border-left:3px solid #ffad66;padding:4px 0 4px 18px !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{SPLIT_TITLE}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{SPLIT_COPY}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE B: 2-Up Clean Media + Open Caption Grid -->
+    <div style="margin:28px 0 0 !important;">
+      <div style="display:flex;flex-wrap:wrap;margin:-9px !important;">
+        <div style="flex:1 1 318px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{IMG_LEFT}}" alt="{{ALT_LEFT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+          <div style="margin:16px 0 0 !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{TITLE_LEFT}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{COPY_LEFT}}</p>
+          </div>
+        </div>
+        <div style="flex:1 1 318px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{IMG_RIGHT}}" alt="{{ALT_RIGHT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+          <div style="margin:16px 0 0 !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{TITLE_RIGHT}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{COPY_RIGHT}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUB-DIVIDER LABEL -->
+    <div style="margin:34px 0 0 !important;padding:16px 0 0 !important;border-top:1px solid #425065;color:#ffad66;font:bold 18px/1.35 Arial,sans-serif;">{{SUBSECTION_HEADING}}</div>
+
+    <!-- MODULE C: 2-Up Top-Accent Comparison Cards (Text Above Media) -->
+    <div style="margin:28px 0 0 !important;">
+      <div style="display:flex;flex-wrap:wrap;margin:-9px !important;">
+        <div style="flex:1 1 318px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#101927;border-radius:9px;overflow:hidden;">
+          <div style="border-top:3px solid #ffad66;padding:18px !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{CARD_A_TITLE}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{CARD_A_COPY}}</p>
+          </div>
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{CARD_A_IMG}}" alt="{{CARD_A_ALT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+        </div>
+        <div style="flex:1 1 318px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#101927;border-radius:9px;overflow:hidden;">
+          <div style="border-top:3px solid #ffad66;padding:18px !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{CARD_B_TITLE}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{CARD_B_COPY}}</p>
+          </div>
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{CARD_B_IMG}}" alt="{{CARD_B_ALT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE D: 2-Up Elevated Cards (Media Above Padded Copy) -->
+    <div style="margin:28px 0 0 !important;">
+      <div style="display:flex;flex-wrap:wrap;margin:-9px !important;">
+        <div style="flex:1 1 318px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#1b2535;border-radius:9px;">
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{ELEV_A_IMG}}" alt="{{ELEV_A_ALT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+          <div style="padding:17px 18px 20px !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{ELEV_A_TITLE}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{ELEV_A_COPY}}</p>
+          </div>
+        </div>
+        <div style="flex:1 1 318px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#1b2535;border-radius:9px;">
+          <div style="border:1px solid #465165;border-radius:9px;overflow:hidden;">
+            <img src="{{ELEV_B_IMG}}" alt="{{ELEV_B_ALT}}" width="1200" height="700" style="display:block;width:100%;height:auto;border:0;margin:0 !important;background:#363636;" />
+          </div>
+          <div style="padding:17px 18px 20px !important;">
+            <h3 style="font:bold 22px/1.18 Arial,sans-serif;letter-spacing:-0.45px;color:#fff;margin:0 0 10px !important;">{{ELEV_B_TITLE}}</h3>
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{ELEV_B_COPY}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- 3. PURE-CSS EYE-CANDY WIDGETS (Zero JS, Zero SVG)                     -->
+  <!--    Use inside a chapter header's right column (flex:1 1 232px)       -->
+  <!-- ==================================================================== -->
+
+  <!-- WIDGET A: Mini Hierarchy / Color-Tag List -->
+  <div style="background:#101d32;padding:40px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+    <div style="max-width:1000px;">
+      <div style="display:flex;flex-wrap:wrap;margin:-9px !important;align-items:center;">
+        <div style="flex:2 1 390px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#81caff;">02 &nbsp; / &nbsp; {{WIDGET_CHAPTER}}</p>
+          <h2 style="font:bold 33px/1.14 Arial,sans-serif;letter-spacing:-1px;margin:0 !important;color:#fff;">{{WIDGET_HEADING}}</h2>
+          <div style="margin:13px 0 0 !important;">
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{WIDGET_INTRO}}</p>
+          </div>
+        </div>
+        <div style="flex:1 1 232px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <div style="padding:18px 22px !important;background:#091324;border-radius:10px;">
+            <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#9ccfff;">{{LIST_HEADER}}</p>
+            <div style="border-top:1px solid #394861;padding:8px 0 !important;font:16px/1.4 Arial,sans-serif;color:#fff;"><span style="color:#d8e3ec;font-weight:bold;">&#9632;</span> &nbsp; {{ITEM_1}} &nbsp; <span style="color:#aabed5;">(6)</span></div>
+            <div style="border-top:1px solid #394861;padding:8px 0 !important;font:16px/1.4 Arial,sans-serif;color:#fff;"><span style="color:#ffad66;font-weight:bold;">&#9632;</span> &nbsp; {{ITEM_2}} &nbsp; <span style="color:#aabed5;">(22)</span></div>
+            <div style="border-top:1px solid #394861;padding:8px 0 !important;font:16px/1.4 Arial,sans-serif;color:#fff;"><span style="color:#80dc84;font-weight:bold;">&#9632;</span> &nbsp; {{ITEM_3}} &nbsp; <span style="color:#aabed5;">(36)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WIDGET B: Pure-CSS Metric / Bar Comparison Card -->
+  <div style="background:#0b2226;padding:40px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+    <div style="max-width:1000px;">
+      <div style="display:flex;flex-wrap:wrap;margin:-9px !important;align-items:center;">
+        <div style="flex:2 1 390px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#78e6cd;">03 &nbsp; / &nbsp; {{METRIC_CHAPTER}}</p>
+          <h2 style="font:bold 33px/1.14 Arial,sans-serif;letter-spacing:-1px;margin:0 !important;color:#fff;">{{METRIC_HEADING}}</h2>
+          <div style="margin:13px 0 0 !important;">
+            <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">{{METRIC_INTRO}}</p>
+          </div>
+        </div>
+        <div style="flex:1 1 232px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+          <div style="background:#09191d;padding:19px !important;border-radius:10px;">
+            <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#8ce2d3;">{{BAR_LABEL}}</p>
+            <div style="margin:10px 0 0 !important;">
+              <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">Before &nbsp; <strong style="color:#fff;">1,110</strong></p>
+              <div style="margin:6px 0 0 !important;background:#334451;"><div style="height:8px;width:20%;background:#a0aec3;"></div></div>
+            </div>
+            <div style="margin:10px 0 0 !important;">
+              <p style="font:16px/1.6 Arial,sans-serif;color:#c9d4e2;margin:0 !important;">After &nbsp; <strong style="color:#fff;">6,038</strong></p>
+              <div style="margin:6px 0 0 !important;background:#334451;"><div style="height:8px;width:100%;background:#67ddc5;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- 4. GETTING STARTED & COMPATIBILITY FOOTER BAND                        -->
+  <!-- ==================================================================== -->
+  <div style="padding:38px 24px !important;box-sizing:border-box !important;border-top:3px solid #ffa75b;">
+    <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#ffa75b;">Getting started</p>
+    <h2 style="font:bold 32px/1.12 Arial,sans-serif;color:#fff;letter-spacing:-1px;margin:0 0 14px !important;">{{START_HEADING}}</h2>
+
+    <div style="display:flex;flex-wrap:wrap;margin:-9px !important;">
+      <div style="flex:1 1 316px;margin:9px !important;box-sizing:border-box !important;min-width:0;background:#151f30;border:1px solid #2b394d;border-radius:14px;overflow:hidden;">
+        <div style="padding:21px !important;box-sizing:border-box !important;">
+          <h3 style="margin:0 0 8px !important;font:bold 21px/1.25 Arial,sans-serif;color:#fff;">1. Install the ZIP</h3>
+          <p style="color:#c6cfde;font:normal 16px/1.65 Arial,sans-serif;margin:0 !important;">In Blender Preferences, use Install from Disk (4.2+) or Install (3.6–4.1). Select the single ZIP and enable {{PRODUCT_NAME}}.</p>
+        </div>
+      </div>
+      <div style="flex:1 1 316px;margin:9px !important;box-sizing:border-box !important;min-width:0;background:#151f30;border:1px solid #2b394d;border-radius:14px;overflow:hidden;">
+        <div style="padding:21px !important;box-sizing:border-box !important;">
+          <h3 style="margin:0 0 8px !important;font:bold 21px/1.25 Arial,sans-serif;color:#fff;">2. Open the sidebar tab</h3>
+          <p style="color:#c6cfde;font:normal 16px/1.65 Arial,sans-serif;margin:0 !important;">Press N in the 3D Viewport to open the sidebar and choose the {{TAB_NAME}} tab.</p>
+        </div>
+      </div>
+      <div style="flex:1 1 316px;margin:9px !important;box-sizing:border-box !important;min-width:0;background:#151f30;border:1px solid #2b394d;border-radius:14px;overflow:hidden;">
+        <div style="padding:21px !important;box-sizing:border-box !important;">
+          <h3 style="margin:0 0 8px !important;font:bold 21px/1.25 Arial,sans-serif;color:#fff;">3. {{STEP_3_TITLE}}</h3>
+          <p style="color:#c6cfde;font:normal 16px/1.65 Arial,sans-serif;margin:0 !important;">{{STEP_3_COPY}}</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="padding:20px 0 0 !important;box-sizing:border-box !important;margin:22px 0 0 !important;border-top:1px solid #344055;">
+      <p style="color:#c6cfde;font:normal 16px/1.65 Arial,sans-serif;margin:0 !important;"><strong style="color:#ffa75b;">Compatibility &amp; Support</strong> &nbsp; Supports Blender 3.6 LTS through 5.2 in one unified package. Created and maintained by SkdSam.</p>
+    </div>
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- 5. OPTIONAL "MORE BY SKDSAM" CROSS-PROMO STRIP                        -->
+  <!--    Populate from references/skdsam-catalog.json                      -->
+  <!-- ==================================================================== -->
+  <div style="background:#0a101b;padding:30px 24px !important;box-sizing:border-box !important;border-top:1px solid #2b384c;">
+    <div style="display:flex;flex-wrap:wrap;margin:-9px !important;align-items:center;">
+      <div style="flex:2 1 380px;margin:9px !important;min-width:0;box-sizing:border-box !important;">
+        <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 8px !important;color:#ffa75b;">More by SkdSam</p>
+        <h3 style="font:bold 22px/1.2 Arial,sans-serif;color:#fff;margin:0 0 8px !important;">Explore more Blender workflow tools</h3>
+        <p style="color:#b8c6db;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">Procedural environments, lighting, glass and marble materials, weather effects, camera tools, and scene organization add-ons built for Blender 3.6 LTS – 5.2.</p>
+      </div>
+      <div style="flex:1 1 200px;margin:9px !important;min-width:0;box-sizing:border-box !important;text-align:left;">
+        <a href="https://superhivemarket.com/creators/skdsam" target="_blank" style="display:inline-block;background:#ffab61;color:#101722;font:bold 15px/1.4 Arial,sans-serif;text-decoration:none;padding:12px 20px !important;border-radius:8px;">Visit SkdSam Store &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+</div>

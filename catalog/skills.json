@@ -2420,6 +2420,16 @@
       "sha256": "3d62372a034fcd7501eed6329251014ee6482dd188fb93aea5159fa8d02010b4"
     },
     {
+      "id": "game-development",
+      "name": "game-development",
+      "description": "Game development orchestrator. Routes to platform-specific skills based on project needs.",
+      "category": "games",
+      "path": "skills/game-development/SKILL.md",
+      "primary": true,
+      "dependencies": [],
+      "sha256": "3116d3513382860f547479d3c3f2729e3878886449e63b545518088c5df1563d"
+    },
+    {
       "id": "game-development/2d-games",
       "name": "2d-games",
       "description": "2D game development principles. Sprites, tilemaps, physics, camera.",
@@ -2498,16 +2508,6 @@
       "primary": false,
       "dependencies": [],
       "sha256": "693e7324cfdcc93fbc80ac18ade23809f2cfd314f1b923dd93058558cf9bbd31"
-    },
-    {
-      "id": "game-development",
-      "name": "game-development",
-      "description": "Game development orchestrator. Routes to platform-specific skills based on project needs.",
-      "category": "games",
-      "path": "skills/game-development/SKILL.md",
-      "primary": true,
-      "dependencies": [],
-      "sha256": "3116d3513382860f547479d3c3f2729e3878886449e63b545518088c5df1563d"
     },
     {
       "id": "game-development/vr-ar",
@@ -4355,6 +4355,21 @@
         "blender-core"
       ],
       "sha256": "50768e415e3bafb63c8013bc46b4f7e825b7230acff54913ce24b4df6557d828"
+    },
+    {
+      "id": "superhive-product-page",
+      "name": "superhive-product-page",
+      "description": "Create high-converting, sanitizer-safe Superhive (formerly Blender Market) product pages, real in-Blender animated WebP add-on demos, 5 exact 1200x600px gallery banners, 12 marketplace tags (no #), 225-char social media excerpt, Q&A inner HTML, brief documentation inner HTML, and customer email campaigns for SkdSam Blender add-ons and assets. Works in both Antigravity and Codex.",
+      "category": "blender",
+      "path": "skills/superhive-product-page/SKILL.md",
+      "primary": true,
+      "dependencies": [
+        "ui-ux-pro-max",
+        "frontend-design",
+        "no-ai-design-slop",
+        "better-ui"
+      ],
+      "sha256": "ebac3a6c535386114518873dc073b07412203e5e49d51deb7c5d108942edf5f2"
     },
     {
       "id": "survival-crafting",

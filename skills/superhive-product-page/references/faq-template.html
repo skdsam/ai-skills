@@ -1,0 +1,77 @@
+<!--
+  Superhive Q&A / FAQ Tab Inner HTML Template (SkdSam Dark-Studio Default)
+  - Paste directly into Superhive -> Documentation & FAQ -> FAQ (Code View).
+  - Strictly uses Superhive-accepted tags & inline styles only (NO <details>/<summary>, NO <style>, NO <svg>).
+  - Every margin, padding, and box-sizing uses !important to survive Superhive host CSS resets.
+-->
+<div style="max-width:1200px;margin:0 auto !important;background:#0c1320;color:#edf3ff;font-family:Arial,Helvetica,sans-serif;overflow-wrap:anywhere;text-align:left;">
+
+  <!-- FAQ HEADER -->
+  <div style="padding:34px 24px !important;box-sizing:border-box !important;background:radial-gradient(ellipse at 93% 0%,#392820 0%,transparent 52%),#101928;border-top:4px solid #ff9c48;">
+    <p style="color:#ffa75b;font:bold 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:1.7px;margin:0 0 10px !important;">SkdSam &nbsp; / &nbsp; Frequently Asked Questions</p>
+    <h2 style="font:bold 34px/1.12 Arial,sans-serif;letter-spacing:-1px;color:#fff;margin:0 0 10px !important;">{{PRODUCT_NAME}} <span style="color:#ffa75b;">Q&amp;A</span></h2>
+    <p style="color:#c6cfde;font:normal 16px/1.6 Arial,sans-serif;margin:0 !important;max-width:780px;">Quick answers on Blender compatibility, installation, workflow safety, and updates before you buy.</p>
+  </div>
+
+  <!-- Q&A CARDS (2-up wrapping Flexbox, stacks cleanly on mobile) -->
+  <div style="background:#101722;padding:34px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+    <div style="display:flex;flex-wrap:wrap;margin:-9px !important;">
+
+      <!-- Q1 -->
+      <div style="flex:1 1 340px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2c3a4f;border-radius:12px;overflow:hidden;">
+        <div style="border-top:3px solid #ffa75b;padding:20px !important;box-sizing:border-box !important;">
+          <p style="color:#ffa75b;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 8px !important;">Q01 &nbsp; / &nbsp; Compatibility</p>
+          <h3 style="font:bold 19px/1.25 Arial,sans-serif;color:#fff;margin:0 0 10px !important;">Which Blender versions are supported?</h3>
+          <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">{{PRODUCT_NAME}} supports Blender {{BLENDER_RANGE}} in a single unified ZIP package — working as a native Blender 4.2+ Extension and a legacy 3.6–4.1 add-on.</p>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div style="flex:1 1 340px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2c3a4f;border-radius:12px;overflow:hidden;">
+        <div style="border-top:3px solid #6edfc8;padding:20px !important;box-sizing:border-box !important;">
+          <p style="color:#6edfc8;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 8px !important;">Q02 &nbsp; / &nbsp; Installation</p>
+          <h3 style="font:bold 19px/1.25 Arial,sans-serif;color:#fff;margin:0 0 10px !important;">Do I need to unzip the download first?</h3>
+          <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">No. Keep the file zipped. In Blender Preferences, click <strong>Install from Disk</strong> (4.2+) or <strong>Install</strong> (3.6–4.1), pick the ZIP, and enable the add-on.</p>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div style="flex:1 1 340px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2c3a4f;border-radius:12px;overflow:hidden;">
+        <div style="border-top:3px solid #81caff;padding:20px !important;box-sizing:border-box !important;">
+          <p style="color:#81caff;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 8px !important;">Q03 &nbsp; / &nbsp; Scene Safety</p>
+          <h3 style="font:bold 19px/1.25 Arial,sans-serif;color:#fff;margin:0 0 10px !important;">{{Q3_QUESTION}}</h3>
+          <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">{{Q3_ANSWER}}</p>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div style="flex:1 1 340px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2c3a4f;border-radius:12px;overflow:hidden;">
+        <div style="border-top:3px solid #c7b4ff;padding:20px !important;box-sizing:border-box !important;">
+          <p style="color:#c7b4ff;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 8px !important;">Q04 &nbsp; / &nbsp; Workflow</p>
+          <h3 style="font:bold 19px/1.25 Arial,sans-serif;color:#fff;margin:0 0 10px !important;">{{Q4_QUESTION}}</h3>
+          <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">{{Q4_ANSWER}}</p>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div style="flex:1 1 340px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2c3a4f;border-radius:12px;overflow:hidden;">
+        <div style="border-top:3px solid #efabda;padding:20px !important;box-sizing:border-box !important;">
+          <p style="color:#efabda;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 8px !important;">Q05 &nbsp; / &nbsp; Performance &amp; Engines</p>
+          <h3 style="font:bold 19px/1.25 Arial,sans-serif;color:#fff;margin:0 0 10px !important;">{{Q5_QUESTION}}</h3>
+          <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">{{Q5_ANSWER}}</p>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div style="flex:1 1 340px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2c3a4f;border-radius:12px;overflow:hidden;">
+        <div style="border-top:3px solid #ffbd72;padding:20px !important;box-sizing:border-box !important;">
+          <p style="color:#ffbd72;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 8px !important;">Q06 &nbsp; / &nbsp; Updates &amp; Support</p>
+          <h3 style="font:bold 19px/1.25 Arial,sans-serif;color:#fff;margin:0 0 10px !important;">Are future updates and support included?</h3>
+          <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">Yes. Your purchase includes future maintenance updates for this release line via your Superhive Orders page. Message <strong>SkdSam</strong> on Superhive if you hit a bug or need help.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>

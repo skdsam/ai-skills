@@ -1,0 +1,90 @@
+<!--
+  Superhive Customer Email Campaign Template (660px Email-Safe Table Layout)
+  - Ready to paste into Superhive -> Emailing Customers -> Code View.
+  - Uses inline styles + bgcolor/cellpadding/cellspacing fallbacks for Gmail, Outlook, and Apple Mail.
+  - Pair with:
+      1. superhive/email-subject.txt        (punchy 45-60 char subject line)
+      2. superhive/email-campaign-inner.html (this fragment)
+      3. superhive/email-preview.html       (wrapped in minimal <!doctype html><body> for browser QA)
+-->
+
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">{{PREHEADER_SUMMARY}}</div>
+<table role="presentation" align="center" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#101927" style="max-width:660px;width:100%;margin:0 auto !important;border-collapse:collapse;background-color:#101927;">
+
+  <!-- HERO BLOCK -->
+  <tr>
+    <td bgcolor="#0b1220" style="background-color:#0b1220;padding:30px 24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <p style="margin:0 0 14px !important;font:bold 12px/1.5 Arial,sans-serif;color:#ffb371;letter-spacing:1.5px;">{{PRODUCT_UPPER}} &nbsp; / &nbsp; {{VERSION}}</p>
+      <h1 style="margin:0 0 16px !important;font:bold 32px/1.13 Arial,Helvetica,sans-serif;letter-spacing:-0.7px;color:#fff;">{{HOOK_LINE_1}}<br>{{HOOK_LINE_2}}</h1>
+      <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">{{RELATABLE_PAIN_PARAGRAPH}}</p>
+      <div style="padding:14px 0 20px !important;">
+        <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">{{RELEASE_PITCH_PARAGRAPH}}</p>
+      </div>
+      <!-- BULLETPROOF CTA BUTTON -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+        <tr>
+          <td bgcolor="#ffab61" style="border-radius:7px;padding:13px 19px !important;text-align:center;">
+            <a href="{{PRODUCT_URL}}" style="font:bold 16px/1.4 Arial,Helvetica,sans-serif;color:#101722;text-decoration:none;">{{PRIMARY_CTA_TEXT}} &rarr;</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- FEATURE 1 + CLICKABLE IMAGE -->
+  <tr>
+    <td bgcolor="#101927" style="background-color:#101927;padding:24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <h2 style="margin:0 0 10px !important;color:#ffb371;font:bold 22px/1.25 Arial,Helvetica,sans-serif;">{{FEAT_1_TITLE}}</h2>
+      <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">{{FEAT_1_COPY}}</p>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#101927" style="background-color:#101927;padding:0 24px 24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <a href="{{PRODUCT_URL}}" style="text-decoration:none;">
+        <img src="{{FEAT_1_CDN_IMAGE}}" alt="{{FEAT_1_ALT}}" width="612" style="display:block;width:100%;max-width:612px;height:auto;border:0;border-radius:8px;color:#fff;font:15px/1.5 Arial,sans-serif;">
+      </a>
+    </td>
+  </tr>
+
+  <!-- FEATURE 2 + CLICKABLE IMAGE -->
+  <tr>
+    <td bgcolor="#101927" style="background-color:#101927;padding:24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <h2 style="margin:0 0 10px !important;color:#89d6ff;font:bold 22px/1.25 Arial,Helvetica,sans-serif;">{{FEAT_2_TITLE}}</h2>
+      <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">{{FEAT_2_COPY}}</p>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#101927" style="background-color:#101927;padding:0 24px 24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <a href="{{PRODUCT_URL}}" style="text-decoration:none;">
+        <img src="{{FEAT_2_CDN_IMAGE}}" alt="{{FEAT_2_ALT}}" width="612" style="display:block;width:100%;max-width:612px;height:auto;border:0;border-radius:8px;color:#fff;font:15px/1.5 Arial,sans-serif;">
+      </a>
+    </td>
+  </tr>
+
+  <!-- TINTED CALLOUT BAND (Text-Only Feature Highlight) -->
+  <tr>
+    <td bgcolor="#102b30" style="background-color:#102b30;padding:24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <h2 style="margin:0 0 10px !important;color:#82ebcf;font:bold 22px/1.25 Arial,Helvetica,sans-serif;">{{CALLOUT_TITLE}}</h2>
+      <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">{{CALLOUT_COPY}}</p>
+    </td>
+  </tr>
+
+  <!-- CLOSING CTA + SIGN-OFF -->
+  <tr>
+    <td bgcolor="#0b1220" style="background-color:#0b1220;padding:24px !important;font-family:Arial,Helvetica,sans-serif;color:#f4f7fc;text-align:left;">
+      <h2 style="margin:0 0 10px !important;color:#ffffff;font:bold 22px/1.25 Arial,Helvetica,sans-serif;">{{CLOSING_HEADING}}</h2>
+      <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">{{QUICK_WHERE_TO_FIND_IT}}</p>
+      <div style="padding:20px 0 !important;">
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+          <tr>
+            <td bgcolor="#ffab61" style="border-radius:7px;padding:13px 19px !important;text-align:center;">
+              <a href="{{PRODUCT_URL}}" style="font:bold 16px/1.4 Arial,Helvetica,sans-serif;color:#101722;text-decoration:none;">{{BOTTOM_CTA_TEXT}} &rarr;</a>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <p style="margin:0 !important;color:#d9e3f1;font:16px/1.55 Arial,Helvetica,sans-serif;">Happy blending,<br><strong>SkdSam</strong></p>
+    </td>
+  </tr>
+
+</table>

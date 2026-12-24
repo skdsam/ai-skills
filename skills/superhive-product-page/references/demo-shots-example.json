@@ -1,0 +1,37 @@
+{
+  "width": 1200,
+  "height": 700,
+  "fps": 12,
+  "quality": 75,
+  "tick_seconds": 0.12,
+  "warmup_ticks": 6,
+  "addon_module": "collection_compactor",
+  "addon_zip": "",
+  "blend_file": "demo_scene.blend",
+  "ui": {
+    "ui_scale": 1.15,
+    "show_sidebar": true,
+    "sidebar_tab": "CC",
+    "shading_type": "SOLID"
+  },
+  "global_setup_code": "",
+  "shots": [
+    {
+      "slug": "compact-restore",
+      "setup_code": "",
+      "steps": [
+        { "label": "before-hold", "code": "", "frames": 10 },
+        { "label": "toggle-compact", "code": "# bpy.ops.collection_compactor.toggle_compact()", "frames": 18 },
+        { "label": "restore-all", "code": "# bpy.ops.collection_compactor.restore_all()", "frames": 12 }
+      ]
+    },
+    {
+      "slug": "lighting-intensity-sweep",
+      "setup_code": "",
+      "sweep": {
+        "frames": 30,
+        "per_frame_code": "# bpy.data.lights['Sun'].energy = 1.0 + t * 5.0"
+      }
+    }
+  ]
+}

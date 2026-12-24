@@ -1,0 +1,96 @@
+<!--
+  Superhive Brief Documentation Tab Inner HTML Template (SkdSam Dark-Studio Default)
+  - Paste directly into Superhive -> Documentation & FAQ -> Documentation (Code View).
+  - Strictly uses Superhive-accepted tags & inline styles only (NO <style>, NO <script>, NO <svg>).
+  - Every margin, padding, and box-sizing uses !important to survive Superhive host CSS resets.
+-->
+<div style="max-width:1200px;margin:0 auto !important;background:#0c1320;color:#edf3ff;font-family:Arial,Helvetica,sans-serif;overflow-wrap:anywhere;text-align:left;">
+
+  <!-- DOCS HEADER -->
+  <div style="padding:34px 24px !important;box-sizing:border-box !important;background:radial-gradient(ellipse at 93% 0%,#1f324a 0%,transparent 52%),#101928;border-top:4px solid #81caff;">
+    <p style="color:#81caff;font:bold 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:1.7px;margin:0 0 10px !important;">SkdSam &nbsp; / &nbsp; Quick Documentation &nbsp; / &nbsp; Version {{VERSION}}</p>
+    <h2 style="font:bold 34px/1.12 Arial,sans-serif;letter-spacing:-1px;color:#fff;margin:0 0 10px !important;">{{PRODUCT_NAME}} <span style="color:#81caff;">Quick Guide</span></h2>
+    <p style="color:#c6cfde;font:normal 16px/1.6 Arial,sans-serif;margin:0 !important;max-width:790px;">Everything you need to install {{PRODUCT_NAME}}, find its controls in Blender, and run your first workflow in under two minutes.</p>
+  </div>
+
+  <!-- 1. INSTALLATION & UI LOCATION -->
+  <div style="background:#101722;padding:34px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+    <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#ffa75b;">01 &nbsp; / &nbsp; Setup</p>
+    <h2 style="font:bold 28px/1.15 Arial,sans-serif;letter-spacing:-0.8px;margin:0 0 18px !important;color:#fff;">Install &amp; open the panel</h2>
+
+    <div style="display:flex;flex-wrap:wrap;margin:-9px !important;">
+      <div style="flex:1 1 280px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2b394d;border-radius:12px;">
+        <div style="padding:19px !important;box-sizing:border-box !important;">
+          <h3 style="margin:0 0 8px !important;font:bold 18px/1.25 Arial,sans-serif;color:#fff;">1. Install the ZIP</h3>
+          <p style="color:#c6cfde;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">Open <strong>Edit &rarr; Preferences &rarr; Get Extensions</strong> (Blender 4.2+) and choose <strong>Install from Disk</strong>, or use <strong>Add-ons &rarr; Install</strong> in Blender 3.6–4.1.</p>
+        </div>
+      </div>
+      <div style="flex:1 1 280px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2b394d;border-radius:12px;">
+        <div style="padding:19px !important;box-sizing:border-box !important;">
+          <h3 style="margin:0 0 8px !important;font:bold 18px/1.25 Arial,sans-serif;color:#fff;">2. Locate in Blender</h3>
+          <p style="color:#c6cfde;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">In the 3D Viewport, press <strong>N</strong> to open the sidebar and select the <strong>{{TAB_NAME}}</strong> tab. {{EXTRA_UI_LOCATION}}</p>
+        </div>
+      </div>
+      <div style="flex:1 1 280px;margin:9px !important;min-width:0;box-sizing:border-box !important;background:#151f30;border:1px solid #2b394d;border-radius:12px;">
+        <div style="padding:19px !important;box-sizing:border-box !important;">
+          <h3 style="margin:0 0 8px !important;font:bold 18px/1.25 Arial,sans-serif;color:#fff;">3. First Action</h3>
+          <p style="color:#c6cfde;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;">{{FIRST_ACTION_STEP}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. CORE TOOLS & PANEL REFERENCE TABLE -->
+  <div style="background:#0d1c29;padding:34px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+    <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#6edfc8;">02 &nbsp; / &nbsp; Reference</p>
+    <h2 style="font:bold 28px/1.15 Arial,sans-serif;letter-spacing:-0.8px;margin:0 0 18px !important;color:#fff;">Main tools at a glance</h2>
+
+    <div style="border:1px solid #35475e;border-radius:10px;overflow:hidden;background:#101927;">
+      <table width="100%" style="width:100%;border-collapse:collapse;margin:0 !important;">
+        <thead>
+          <tr>
+            <th align="left" style="background:#162336;color:#6edfc8;font:bold 13px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;padding:13px 16px !important;border-bottom:1px solid #35475e;text-align:left;">Control / Panel</th>
+            <th align="left" style="background:#162336;color:#6edfc8;font:bold 13px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;padding:13px 16px !important;border-bottom:1px solid #35475e;text-align:left;">What It Does</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:13px 16px !important;border-bottom:1px solid #263447;color:#fff;font:bold 15px/1.5 Arial,sans-serif;vertical-align:top;">{{TOOL_1_NAME}}</td>
+            <td style="padding:13px 16px !important;border-bottom:1px solid #263447;color:#c9d4e2;font:normal 15px/1.55 Arial,sans-serif;vertical-align:top;">{{TOOL_1_DESC}}</td>
+          </tr>
+          <tr>
+            <td style="padding:13px 16px !important;border-bottom:1px solid #263447;color:#fff;font:bold 15px/1.5 Arial,sans-serif;vertical-align:top;">{{TOOL_2_NAME}}</td>
+            <td style="padding:13px 16px !important;border-bottom:1px solid #263447;color:#c9d4e2;font:normal 15px/1.55 Arial,sans-serif;vertical-align:top;">{{TOOL_2_DESC}}</td>
+          </tr>
+          <tr>
+            <td style="padding:13px 16px !important;border-bottom:1px solid #263447;color:#fff;font:bold 15px/1.5 Arial,sans-serif;vertical-align:top;">{{TOOL_3_NAME}}</td>
+            <td style="padding:13px 16px !important;border-bottom:1px solid #263447;color:#c9d4e2;font:normal 15px/1.55 Arial,sans-serif;vertical-align:top;">{{TOOL_3_DESC}}</td>
+          </tr>
+          <tr>
+            <td style="padding:13px 16px !important;color:#fff;font:bold 15px/1.5 Arial,sans-serif;vertical-align:top;">{{TOOL_4_NAME}}</td>
+            <td style="padding:13px 16px !important;color:#c9d4e2;font:normal 15px/1.55 Arial,sans-serif;vertical-align:top;">{{TOOL_4_DESC}}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 3. PREFERENCES, TROUBLESHOOTING & SUPPORT -->
+  <div style="background:#141a2b;padding:34px 24px !important;box-sizing:border-box !important;border-top:1px solid #374253;">
+    <p style="font:bold 12px/1.5 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px !important;color:#c7b4ff;">03 &nbsp; / &nbsp; Preferences &amp; Tips</p>
+    <h2 style="font:bold 28px/1.15 Arial,sans-serif;letter-spacing:-0.8px;margin:0 0 16px !important;color:#fff;">Shortcuts, settings &amp; troubleshooting</h2>
+
+    <div style="border-left:3px solid #c7b4ff;padding:4px 0 4px 18px !important;margin:0 0 18px !important;">
+      <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;"><strong style="color:#fff;">Add-on Preferences:</strong> {{PREFERENCES_NOTE}}</p>
+    </div>
+
+    <div style="border-left:3px solid #ffa75b;padding:4px 0 4px 18px !important;margin:0 0 18px !important;">
+      <p style="color:#c9d4e2;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;"><strong style="color:#fff;">Updating cleanly:</strong> Uninstall or disable any previous version, restart Blender if needed, then install the latest ZIP from your Superhive Orders page.</p>
+    </div>
+
+    <div style="padding:16px 0 0 !important;margin:18px 0 0 !important;border-top:1px solid #344055;">
+      <p style="color:#c6cfde;font:normal 15px/1.6 Arial,sans-serif;margin:0 !important;"><strong style="color:#81caff;">Need help?</strong> Contact <strong>SkdSam</strong> through Superhive messaging with your Blender version, add-on version ({{VERSION}}), and a brief description of the scene or steps to reproduce.</p>
+    </div>
+  </div>
+
+</div>

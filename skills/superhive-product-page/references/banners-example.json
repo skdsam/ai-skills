@@ -1,0 +1,86 @@
+{
+  "product_name": "COLLECTION COMPACTOR",
+  "category_label": "BLENDER ADD-ON",
+  "banners": [
+    {
+      "slug": "01-compact",
+      "accent": "#ff9c48",
+      "headline_lines": ["Compact a", "collection"],
+      "subcopy": "Hide the objects inside a collection. Restore them without revealing objects you already had hidden.",
+      "image": "",
+      "panel_title": "View Layer · Scene Collection",
+      "rows": [
+        { "label": "Architecture", "badge": "Visible", "color": "#ff9c48" },
+        { "label": "Furniture", "badge": "Visible", "color": "#5ca8ff" },
+        { "label": "Props", "badge": "Compacted", "color": "#5ca8ff", "active": true },
+        { "label": "Vase", "badge": "Hidden", "color": "#ff9c48", "indent": 1, "dim": true },
+        { "label": "Books", "badge": "Hidden", "color": "#ff9c48", "indent": 1, "dim": true },
+        { "label": "Lighting", "badge": "Visible", "color": "#f5b841" }
+      ],
+      "footer_left": "Props",
+      "footer_right": "3 objects hidden"
+    },
+    {
+      "slug": "02-solo",
+      "accent": "#5ca8ff",
+      "headline_lines": ["Solo a", "collection"],
+      "subcopy": "Isolate one collection while you work. End Solo to bring back the previous view layer state.",
+      "image": "",
+      "panel_title": "View Layer · Solo Mode",
+      "rows": [
+        { "label": "Architecture", "badge": "Hidden", "color": "#ff9c48", "dim": true },
+        { "label": "Furniture", "badge": "Solo", "color": "#5ca8ff", "active": true },
+        { "label": "Props", "badge": "Hidden", "color": "#5ca8ff", "dim": true },
+        { "label": "Lighting", "badge": "Hidden", "color": "#f5b841", "dim": true }
+      ],
+      "footer_left": "Furniture",
+      "footer_right": "Solo active"
+    },
+    {
+      "slug": "03-groups",
+      "accent": "#5de0c0",
+      "headline_lines": ["Smart", "groups"],
+      "subcopy": "Group collections manually or automatically by name, colour tag, object type or face count.",
+      "image": "",
+      "panel_title": "Smart Groups · Rules",
+      "rows": [
+        { "label": "Scenery (Manual)", "badge": "2 collections", "color": "#5de0c0", "active": true },
+        { "label": "Heavy Meshes (>250)", "badge": "Auto rule", "color": "#5de0c0" },
+        { "label": "Green Tag Filter", "badge": "Trees (36)", "color": "#80dc84" }
+      ],
+      "footer_left": "Smart Groups",
+      "footer_right": "Rule matched"
+    },
+    {
+      "slug": "04-snapshots",
+      "accent": "#b599ff",
+      "headline_lines": ["Visibility", "snapshots"],
+      "subcopy": "Save named visibility states, camera presets and viewport bookmarks you can recall in one click.",
+      "image": "",
+      "panel_title": "Saved Visibility",
+      "rows": [
+        { "label": "Cabin Only", "badge": "Snapshot", "color": "#b599ff", "active": true },
+        { "label": "Front Camera Preset", "badge": "Auto recall", "color": "#81caff" },
+        { "label": "History Checkpoint", "badge": "Step back", "color": "#efabda" }
+      ],
+      "footer_left": "Cabin Only",
+      "footer_right": "State restored"
+    },
+    {
+      "slug": "05-rename",
+      "accent": "#f5b841",
+      "headline_lines": ["Batch", "rename"],
+      "subcopy": "Add prefixes, suffixes, colour tags or numbering to several collections at once.",
+      "image": "",
+      "panel_title": "Batch Rename · SET_",
+      "rows": [
+        { "label": "SET_Architecture", "badge": "Updated", "color": "#ff9c48", "active": true },
+        { "label": "SET_Furniture", "badge": "Updated", "color": "#5ca8ff", "active": true },
+        { "label": "SET_Props", "badge": "Updated", "color": "#5ca8ff", "active": true },
+        { "label": "Lighting", "badge": "Unchanged", "color": "#f5b841" }
+      ],
+      "footer_left": "SET_",
+      "footer_right": "Prefix applied"
+    }
+  ]
+}
